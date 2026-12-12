@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Salt — Local Wood-Fired Bistro",
+  "description": "Seasonal wood-fired menu, neighborhood dining hours, and table reservations or inquiries for Alder & Salt on Maple Street.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
